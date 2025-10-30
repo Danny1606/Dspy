@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About Us</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f8ff;
+      color: #2c3e50;
+      margin: 0;
+      padding: 20px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .dark-mode {
+      background-color: #121212;
+      color: #e0e0e0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+      background-color: #ffffff;
+      border-bottom: 2px solid #1e90ff;
+      padding: 10px 20px;
+      margin-bottom: 30px;
+    }
+
+    .dark-mode nav ul {
+      background-color: #1e1e1e;
+      border-bottom: 2px solid #3498db;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #1e90ff;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .dark-mode nav a {
+      color: #4aa8ff;
+    }
+
+    nav a:hover {
+      color: #ff4500;
+      transform: scale(1.05);
+    }
+
+    h1 {
+      font-size: 32px;
+      color: #1e90ff;
+      margin-bottom: 20px;
+    }
+
+    .dark-mode h1 {
+      color: #4aa8ff;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .dark-mode ul {
+      background-color: #1e1e1e;
+      box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+    }
+
+    ul li {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    a {
+      color: #1e90ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .dark-mode a {
+      color: #4aa8ff;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    #themeToggle {
+      background-color: #1e90ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    #themeToggle:hover {
+      background-color: #104e8b;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="tutorials/tutorials.html">Tutorials</a></li>
+    </ul>
+  </nav>
+
+  <button id="themeToggle" onclick="toggleTheme()">Toggle Dark Mode</button>
+
+  <h1>About Data Analyst News</h1>
+
+  <p><strong>Welcome!</strong> I'm <strong>Danny dhe Dspy</strong>, a passionate data analyst based in <strong>Mang'uu, Kenya</strong>. I created Data Analyst News to share insights, tutorials, and trends that help data professionals grow and stay informed.</p>
+
+  <p>Whether you're just starting out or already deep in the world of analytics, this site is here to support your journey. I cover topics like:</p>
+
+  <ul>
+    <li>📊 Data visualization techniques</li>
+    <li>🧠 Machine learning and predictive modeling</li>
+    <li>📈 Industry trends and tools (Excel, Power BI, Python)</li>
+    <li>💼 Career tips and analyst workflows</li>
+  </ul>
+
+  <p>My mission is simple: to make data more accessible, understandable, and impactful. I believe that with the right tools and mindset, anyone can turn numbers into knowledge.</p>
+
+  <p>Thanks for visiting — and feel free to reach out through the <a href="contact.html">Contact page</a> if you’d like to connect or collaborate!</p>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
