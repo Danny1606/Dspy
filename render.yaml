@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: data-news-site
+    env: static
+    branch: data-news-site
+    staticPublishPath: /
+    buildCommand: ""
